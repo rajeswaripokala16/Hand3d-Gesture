@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Hand Control</title>
+  <style>
+    body { margin: 0; background: #000; overflow: hidden; font-family: sans-serif; }
+    #video-container { position: fixed; top: 10px; right: 10px; width: 200px; border: 2px solid #00f2ff; border-radius: 8px; transform: scaleX(-1); }
+    #ui { position: fixed; top: 10px; left: 10px; color: #00f2ff; background: rgba(0,0,0,0.7); padding: 15px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <div id="ui">
+    <h3>3D Hand Interface</h3>
+    <div id="status">Loading AI...</div>
+  </div>
+  <video id="webcam" style="display:none;" autoplay playsinline></video>
+  <canvas id="video-overlay" id="video-container"></canvas>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
